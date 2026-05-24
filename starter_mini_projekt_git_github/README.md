@@ -4,12 +4,12 @@
 
 ## Autor
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
+Imię i nazwisko:Szymon Wojnowski
+Klasa / grupa: .4TP
 
 ## Cel projektu
 
-Napisz własnymi słowami, po co powstał projekt i czego uczysz się podczas pracy z Git oraz GitHub.
+Uczę się pracować w terminalu jak i na samej platformie github z użyciem Gita
 
 ## Opis projektu
 
@@ -43,4 +43,4 @@ W repozytorium ma być co najmniej 10 commitów. W tym miejscu opisz krótko, co
 
 ## Link do repozytorium
 
-Wklej link do publicznego repozytorium GitHub: ........................................
+Wklej link do publicznego repozytorium GitHub: https://github.com/Szymonek225/git-mini-projekt-Szymon-Wojnowski
