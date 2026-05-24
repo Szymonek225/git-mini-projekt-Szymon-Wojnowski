@@ -4,3 +4,4 @@
 2. Komunikat commita powinien jasno mówić, co zmieniono.
 3. Nie wysyłamy kluczy prywatnych, haseł ani plików `.env`.
 4. Branch roboczy służy do jednej grupy zmian.
+5.Praca na 3 branchach roboczych
